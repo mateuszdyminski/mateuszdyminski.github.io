@@ -7,6 +7,8 @@ summary = "Apache Kafka on Kubernetes workshop"
 
 +++
 
+Details of the training could be find here: [https://github.com/mateuszdyminski/kafka-workshop](https://github.com/mateuszdyminski/kafka-workshop)
+
 ## Agenda
 
 - [Lecture] - Lecture session

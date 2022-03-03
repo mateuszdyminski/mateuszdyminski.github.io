@@ -7,6 +7,8 @@ summary = "Software Architecture - Principles and Practices"
 
 +++
 
+Details of the training could be find here: [https://github.com/mateuszdyminski/architecture](https://github.com/mateuszdyminski/architecture)
+
 ## Agenda
 
 * Part 1

@@ -7,6 +7,8 @@ summary = "Distributed Messaging with Apache Kafka"
 
 +++
 
+Details of the training could be find here: [https://github.com/mateuszdyminski/dist-messaging-workshop/](https://github.com/mateuszdyminski/dist-messaging-workshop/)
+
 ## Agenda
 
 * Overview of Distributed Messaging Systems
