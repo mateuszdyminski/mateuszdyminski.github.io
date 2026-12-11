@@ -32,3 +32,8 @@ body > main {
 body > footer {
     flex-shrink: 0;
 }
+
+/* X (formerly Twitter) icon: white on hover instead of Twitter blue */
+.twitter:hover {
+    fill: #fff;
+}
