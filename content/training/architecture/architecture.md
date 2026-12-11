@@ -1,7 +1,7 @@
 +++
 categories = ["Training", "Workshop", "Consulting", "Architecture", "Microservices", "Monolith"]
 date = "2022-03-02T09:50:37+01:00"
-draft = false
+draft = true
 title = "Software Architecture - Principles and Practices"
 summary = "Software Architecture - Principles and Practices"
 

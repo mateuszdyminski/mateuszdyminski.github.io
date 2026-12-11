@@ -1,7 +1,7 @@
 +++
 categories = ["Apache Kafka", "Training", "Workshop", "Consulting", "Kubernetes"]
 date = "2022-02-28T11:50:37+01:00"
-draft = false
+draft = true
 title = "Distributed Messaging with Apache Kafka"
 summary = "Distributed Messaging with Apache Kafka"
 

@@ -46,15 +46,3 @@ canonifyURLs = true
     name = "Talks"
     url = "/talks/"
     weight = -140
-
-  [[menu.main]]
-    identifier = "training"
-    name = "Trainings"
-    url = "/training/"
-    weight = -130
-
-  [[menu.main]]
-    identifier = "contact"
-    name = "Contact"
-    url = "/contact/"
-    weight = -120

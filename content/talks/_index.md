@@ -4,8 +4,6 @@ description: "Some of talks which I gave"
 featured_image: "images/audience.jpg"
 ---
 
-## Conferences - upcomming
-
 ## Conference talks
 
 * [2021] [JDD](https://2021.jdd.org.pl/) - **Take your architecture to the next level with Change Data Capture(CDC)** - [slides](https://github.com/mateuszdyminski/cdc/blob/master/presentation/CDC.pptx), video, [repo](https://github.com/mateuszdyminski/cdc)
