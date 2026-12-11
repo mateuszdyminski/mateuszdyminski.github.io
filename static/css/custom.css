@@ -17,3 +17,18 @@
 .pa3.pa4-ns.w-100.w-70-ns.center {
     display: none;
 }
+
+/* Keep the footer at the bottom of the viewport on short pages */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+body > main {
+    flex: 1 0 auto;
+}
+
+body > footer {
+    flex-shrink: 0;
+}
